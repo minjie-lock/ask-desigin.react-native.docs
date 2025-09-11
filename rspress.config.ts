@@ -1,5 +1,7 @@
 import * as path from 'node:path';
 import { defineConfig } from 'rspress/config';
+import ghpages from 'rspress-plugin-gh-pages';
+
 
 export default defineConfig({
   root: path.join(__dirname, 'docs'),
@@ -9,6 +11,7 @@ export default defineConfig({
     light: '/rspress-light-logo.png',
     dark: '/rspress-dark-logo.png',
   },
+  base: '/ask-design-react-native',
   lang: 'cn',
   themeConfig: {
     socialLinks: [
@@ -40,4 +43,10 @@ export default defineConfig({
     //   }
     // ]
   },
+  plugins: [
+    ghpages({
+      repo: 'https://github.com/minjie-lock/react-native.ask-desigin.github.io',
+      branch: 'docs',
+    }),
+  ]
 });
