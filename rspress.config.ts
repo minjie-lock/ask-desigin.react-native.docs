@@ -7,10 +7,10 @@ export default defineConfig({
   root: path.join(__dirname, 'docs'),
   title: 'Ask Design',
   icon: '/rspress-icon.png',
-  logo: {
-    light: '/rspress-light-logo.png',
-    dark: '/rspress-dark-logo.png',
-  },
+  // logo: {
+  //   light: '/rspress-light-logo.png',
+  //   dark: '/rspress-dark-logo.png',
+  // },
   base: '/react-native.ask-desigin.docs',
   lang: 'cn',
   themeConfig: {
