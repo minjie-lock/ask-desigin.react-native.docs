@@ -11,7 +11,7 @@ export default defineConfig({
     light: '/rspress-light-logo.png',
     dark: '/rspress-dark-logo.png',
   },
-  base: '/ask-design',
+  base: '/react-native.ask-desigin.docs',
   lang: 'cn',
   themeConfig: {
     socialLinks: [
@@ -45,7 +45,7 @@ export default defineConfig({
   },
   plugins: [
     ghpages({
-      repo: 'https://github.com/minjie-lock/react-native.ask-desigin.github.io',
+      repo: 'https://github.com/minjie-lock/react-native.ask-desigin.docs',
       branch: 'main',
     }),
   ]
