@@ -1,29 +1,11 @@
-# Ask Design Docs
+# Ask Design for React Native Docs
 
-## Setup
+This is the repository for the Ask Design for React Native documentation.
 
-Install the dependencies:
-
-```bash
-npm install
-```
-
-## Get started
-
-Start the dev server:
+# Installation
 
 ```bash
-npm run dev
+bun add @ask-design/react-native
 ```
 
-Build the website for production:
-
-```bash
-npm run build
-```
-
-Preview the production build locally:
-
-```bash
-npm run preview
-```
+# Usage
