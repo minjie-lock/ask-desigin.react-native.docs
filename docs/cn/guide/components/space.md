@@ -30,7 +30,7 @@ export default function Root() {
       <SeparationLine children="垂直方向" />
       <Space direction="vertical">
         <Button>Button</Button>
-        <Button>Button</Button>
+        <Button>Button</Button
         <Button>Button</Button>
       </Space>
     </View>
